@@ -1,0 +1,36 @@
+html body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+position: relative;
+top: 30px;
+}
+button{
+    width: 120px;
+    height: 35px;
+     color: white;
+    background: rgb(185, 51, 51);
+    border: 1px;
+    box-shadow: -6px -6px 15px rgba(0, 0, 0, 0.5);
+
+}
+body .btn-2:hover{
+    background: rgb(51, 175, 155);
+    color: black;
+    box-shadow:-6px -6px 15px rgba(187, 20, 20, 0.5);
+ transition: all 0.3s ease-in;
+}
+body .btn-3{
+outline: 2px solid rgb(37, 3, 48);
+outline-offset: 5px;
+box-shadow: -9px -9px 15 rgba(0, 0, 0, 0.5);
+}
+body .btn-4{
+    border-radius: 25px;
+    width: 150px;
+    height: 45px;
+}
+body .btn-5{
+    background: linear-gradient(rgb(255, 0, 0, 0.7),rgb(0, 0, 255, 0.7));
+}

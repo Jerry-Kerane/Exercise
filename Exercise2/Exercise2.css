@@ -1,0 +1,28 @@
+body{
+    margin: 0;
+}
+.nav-bar{
+    background-color: rgb(55, 0, 255);
+   
+    display: flex;
+    justify-content: space-between;
+align-items: center;
+padding: 15px 40px;
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+
+}
+.nav-links a{
+    text-decoration: none;
+}
+.nav-links a:hover{
+    color: white;
+}
+ a .btn{
+border: 1px solid;
+width: 100px;
+height: 40px;
+}

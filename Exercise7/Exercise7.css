@@ -1,0 +1,540 @@
+body{
+    position:relative;
+    background: url('./pexels-felix-mittermeier-956981.jpg') right no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    min-height: 100vh;
+    width: 100vw;}
+    .nav-bar {
+     background: rgba(211, 211, 211, 1);
+        border: 1px;
+        width: 100vw;
+        height: 120px;
+        margin: -7px -7px;
+        border-radius: 5px;
+    }
+    .links{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text
+    }
+    .links i{
+        letter-spacing: 2px;
+        font-weight: 900;
+        font-size: 700;
+        
+        padding: 20px 20px;
+        
+        position: absolute;
+        left: -5px;
+        top: 40px;
+    
+    }
+    .links a{
+        position: relative;
+        left: 400px;
+        top: 18px;
+        color: #fff;
+        text-decoration: none;
+        margin: 20px 15px;
+        padding: 20px 20px;
+        font-size: large;
+        font-weight: 700;
+        color: black;
+    
+    }
+    .links a:hover{
+
+        color: #fff;
+    }
+
+    #button{
+        border-radius: 40px;
+        margin-right: 50px;
+        border: 1px solid black;
+        padding: 10px 25px;
+
+        display: flex;
+        justify-content: center; /* ici j'ai eu des difficultées a centrer le text alors tu utilise flexbox*/
+        align-items: center;
+        background: rgb(214, 106, 66);
+        color: #fff;
+        
+    }
+#button:hover{
+transform: scale(1.1);
+background:rgba(105, 51, 31, 0.842) ;
+color: black;
+border: 1px rgba(105, 51, 31, 0.842) ;
+
+}
+
+
+    .section-1{
+        margin-top: 25px;
+        border-radius: 25px;
+        background-color: rgba(255,255,255,0.1);
+        min-height: 350px;
+        width: 100vw;
+font-size: larger;
+font-weight: 800;
+     
+        
+   }
+   .section-1 section{
+       position: relative;
+       top: 100px;
+       left: 80px;
+   }
+  .Heroic   h1{
+color: white;
+
+
+    }
+.Heroic p {
+    color: rgba(247, 221, 221, 0.979);
+    margin-left: 20px;
+    margin-bottom: 20px;
+}
+
+.Heroic button{
+    border: 1px;
+    width: 130px;
+    height: 35px;
+    margin-top: 30px;
+    margin-right: 50px;
+    position: relative;
+    top: -230px;
+    
+}
+.btn1{
+    position: static;
+    border-radius: 12px;
+    background: rgba(18, 18, 211, 0.616);
+    color: white;
+    box-shadow: -6px -6px -12px rgba(16, 255, 75, 0.616);
+    outline: 1px solid rgba(18, 53, 211, 0.651);
+    font-weight: bold;    
+    transition: all 0.5 ease-in-out;
+
+}
+.btn2{
+    position: static;
+    border-radius: 12px;
+    background:white;
+    color: rgba(18, 18, 211, 0.616);
+    box-shadow: -6px -6px -12px rgba(16, 255, 75, 0.616);
+    outline: 2px solid rgba(18, 53, 211, 0.651);
+    font-weight: bold;
+    transition: all 0.5 ease-in-out;
+}
+.btn1:hover{
+     background:white;
+    color: rgba(18, 18, 211, 0.616);
+    box-shadow: -6px -6px -12px rgba(16, 255, 75, 0.616);
+    transform: scale(1.3);
+}
+
+.btn2:hover{
+    background: rgba(18, 18, 211, 0.616);
+    color: white;
+    box-shadow: -6px -6px -12px rgba(16, 255, 75, 0.616);
+    transform: scale(1.3);
+
+}
+
+
+
+img{
+    height: 300px;
+    height: 300;
+position: relative;
+left: 400px;
+top: -190px;
+border-radius: 12px;
+box-shadow: rgba(190, 184, 184, 0.74);
+z-index: -2;
+transition: all 0.2s ease-in-out;
+
+}
+img:hover{
+    box-sizing: -9px 9px 15px rgba(223, 224, 139, 0.5);
+    transform: rotate(1turn);
+    cursor: pointer;
+}
+
+
+.shop{
+ position: relative;
+ top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 80px 40px;
+        border-radius: 25px;
+        background-color: rgba(255,255,255,0.1);
+        min-height: 250px;
+        width: 100vw;
+
+}
+.shop div{
+    border: 1px ;
+    width: 190px;
+    height: 150px;
+    color: #000000;
+    padding: 15px 15px;
+        background-color: rgba(255, 255, 255, 0.829);
+        border-radius: 12px;
+        position: relative;
+        left: -140px;
+        transition: all 0.2s linear;
+    
+}
+.shop p{
+    padding-top: 15px;
+    text-align: center;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  
+}
+.shop i{
+    position: relative;
+    left: 65px;
+    font-size: 3rem;
+}
+ #boom1{
+font-size:larger;
+font-weight: 700;
+margin-bottom: -10px;
+ position: relative;
+   top: 20px; 
+   left: 10px;
+}
+#boom2{
+    position: relative;
+    top: 55px;
+    left: -54px;
+    text-align: center;
+}
+
+#boom3
+    
+{
+    font-size:larger;
+font-weight: 700;
+margin-bottom: -10px;
+position: relative;
+   top: 20px; 
+   left: 18px;
+}
+#boom4{
+       position: relative;
+    top: 55px;
+    left: -54px;
+    text-align: center;}
+#boom5{
+       font-size:larger;
+font-weight: 700;
+margin-bottom: -10px;
+position: relative;
+   top: 20px; 
+   left: 1px;
+}
+#boom6{
+       position: relative;
+    left: -70px;
+    top: 55px;
+    
+    
+}
+
+
+
+.shop h1
+{position: relative;
+    top: -150px;
+    left: 330px;
+    color: #fff;
+   
+
+}
+.shop div:hover{
+    background-color:rgba(255, 255, 255, 0.959);
+    transform: scale(1.1) ;
+}
+
+div{
+    display: flex;
+    }
+
+
+    .section-3{
+        position: relative;
+ top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 80px 40px;
+        border-radius: 25px;
+        background-color: rgba(255,255,255,0.1);
+        min-height: 250px;
+        width: 100vw;
+        margin-top: 20px;
+    }
+
+    .section3 .one{
+background-color: #ffffffbd;
+        width: 200px;
+height: 200px;
+border: 1px solid rgb(236, 232, 232);
+border-radius: 9px;
+box-shadow: -9px 9px 15px #9b8ec4;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items:center ;
+margin: 20px 20px;
+position: relative;
+left: -120px;
+top: 45px;
+transition: all 0.5 linear;
+
+
+
+
+}
+.section3 .two{
+    background-color: #ffffffbd;
+     width: 200px;
+height: 200px;
+border: 1px solid #9b8ec4;
+box-shadow: -9px 9px 15px #9b8ec4;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+margin: 20px 20px;
+border-radius: 9px;
+position: relative;
+left: -120px;
+top: 45px;
+transition: all 0.5 linear;
+}
+.section3 .three{
+    background-color: #ffffffbd;
+       width: 200px;
+height: 200px;
+border: 1px solid rgb(236, 232, 232);
+border-radius: 9px;
+box-shadow: -9px 9px 15px #9b8ec4;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+margin: 20px 20px;
+position: relative;
+left: -120px;
+top: 45px;
+transition: all 0.5 linear;
+}
+
+.two div{
+    
+    border: 1px ;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+    background-color: #cfccd8;
+    width: 100%;
+    height: 30px;
+    position: relative;
+    top:-35px;
+    border-bottom: 1px solid #494163 ;
+}
+
+.two p{
+    color: #775cd1 ;
+    position: relative;
+    top: -25px;
+    font-size: smaller;
+    font-weight: light;
+}
+.two span{
+    font-size: larger;
+    font-weight: bold;
+    position: relative;
+    top: -35px;
+    
+}
+.two button{
+    background-color: #775cd1;
+   position: relative;
+   top: -12px;
+
+}
+
+ .one p{
+font-size: larger;
+        font-weight: bold;
+        position: relative;
+        top: -10px;
+        left: 50px;
+    }
+.one div{
+   border: 1px ;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+    background-color:;
+    width: 155px;
+    height: 45px;
+    position: relative;
+    top:-50px;
+    border-bottom: 1px solid #04020c ;
+}
+.one span{
+     font-size: larger;
+    font-weight: bold;
+    position: relative;
+    top: -20px;
+}
+
+.one button{
+    background: #6056eefd;
+}
+
+
+.three div{border: 1px ;
+    border-top-left-radius: 9px;
+    border-top-right-radius: 9px;
+    background-color:;
+    width: 155px;
+    height: 45px;
+    position: relative;
+    top:-50px;
+    border-bottom: 1px solid #0b0618 ;}
+    .three p{
+        font-size: larger;
+        font-weight: bold;
+        position: relative;
+        top: -10px;
+        left: 40px;
+    }
+    .three span{
+         font-size: larger;
+    font-weight: bold;
+    position: relative;
+    top: -20px;
+    }
+    .three button{
+        background: #40e068;
+    }
+
+.two h3{
+ position: relative;
+ 
+ left: 50px;
+ top: -10px; 
+ border: 1px solid #cfccd8;
+ width: 95px;
+ height: 35px;
+ text-align: center;
+ border-radius: 2px  ;
+ background: #9b8ec4;
+}
+button{
+    width: 100px;
+    height: 35px;
+    border: 1px;
+    border-radius: 12px;
+    color: white;
+}
+
+.one:hover
+{
+    transform: scale(1.1);
+    background:#ffffffab;
+    box-shadow: #cfccd8;
+ box-shadow: -9px -12px  18px #cfccd8;
+}
+.two:hover
+{
+    transform: scale(1.1);
+    background:#ffffffab;
+    box-shadow: #cfccd8;
+     box-shadow: -9px -12px  18px #cfccd8;
+
+}
+.three:hover
+{
+    transform: scale(1.1);
+    background:#ffffffab;
+    box-shadow: -9px -12px  18px #cfccd8;
+
+}
+.three button:hover{
+    transform: scale(1.2);
+ box-shadow: -9px -12px  12px #1ab86967;
+}
+.two button:hover{
+    transform: scale(1.2);
+ box-shadow: -9px -12px  12px #7847af70;
+}
+.one button:hover{
+    transform: scale(1.2);
+ box-shadow: -9px -12px  12px #3e5de69f;
+}
+.section3 h1{
+    position: relative;
+    top: -45px;
+    left: 325px;
+    color: #fff;
+    font-weight: bold;
+    
+}
+.footer{
+     position: relative;
+ top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 80px 40px;
+        border-radius: 25px;
+        background-color: rgba(255,255,255,0.1);
+        min-height: 250px;
+        width: 100vw;
+        margin-top: 20px;
+}
+.footer h1{
+    color: white;
+  position: relative;
+  top: -120px;
+  left: 570px;
+}
+.footer div{
+    border: 1px solid rgba(248, 248, 248,0.7);
+    width: 4000px;
+    position: relative;
+    top: -60px;
+    right: -25px;
+    margin: 20px 20px;
+
+}
+
+.footer span{
+    margin: 15px 15px;
+    color: white;
+    position: relative;
+    left: -525px;
+    margin: 20px 0;
+    display: inline-flex;
+
+}
+
+.footer i{
+   
+    position: relative;
+    top: 60px;
+    left: -700px;
+}

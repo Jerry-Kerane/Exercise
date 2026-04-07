@@ -1,0 +1,32 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: blue;
+   
+}
+.image img{
+    width: 100%;
+    border-radius: 10px;
+    transition: 0.3s;
+    
+    
+}
+.image{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+.image:hover{
+    transform:scale(1.05) ;
+}
+@media screen (max-width:780px) {
+    .image{
+        grid-template-columns:repeat(2,1fr)
+    }
+}
+
+@media screen (max-width:450px) {
+    .image{
+        grid-template-columns:1fr;
+    }
+}
