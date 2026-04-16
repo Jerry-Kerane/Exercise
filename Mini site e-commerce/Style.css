@@ -1,0 +1,143 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav {
+position: sticky; /* ou fixed */
+top: 0;
+z-index: 999;
+width: 100%;
+}
+
+
+.native nav{
+    width: 100vw;
+    height: 100px;
+background: rgba(255, 255, 255, 0.15);
+ backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+nav ul{
+    display: flex;
+    gap: 40px;
+    list-style: none;
+   
+}
+nav a{
+    text-decoration: none;
+}
+li a{
+    color: rgba(0, 0, 0, 0.541);
+   margin-right: 50px;
+}
+li a:hover{
+
+color: khaki;
+
+}
+nav input{
+    width: 400px;
+    height: 45px;
+    border-radius: 25px;
+text-align: center;
+font-size: 150%;
+font-weight: lighter;
+border: 1px solid;
+}
+
+input:hover{
+    background-color: rgba(128, 128, 128, 0.185);
+    border: 1px;
+}
+nav .nav-bar{
+    color: rgba(0, 0, 0, 0.541);
+    font-size: 225%;
+    margin-left:20px ;
+}
+nav .nav-bar:hover{
+    transform: scale(1.06);
+}
+img{
+height: 200px;
+}
+
+.article{
+    display: grid;
+ background: rgba(255, 255, 255, 0.096);
+ backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 20px;
+    margin-right: 20px;
+    height: 800px;
+    
+}
+
+#cart {
+    display: grid;
+    justify-items: center;
+
+    margin-top: 10px;
+    background-color: rgba(182, 173, 173, 0.644);
+    backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.192);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    width: 290px;
+    height: 360px;
+    margin-left: 60px;
+    border-radius: 12px;
+}
+#cart img{
+    border: 8px;
+    margin-top: 20px;
+}
+#cart Button{
+    width: 120px;
+    height: 40px;
+    border-radius: 25px;
+    border: 1px ;
+
+}
+#cart h3{
+    color: rgb(59, 58, 58);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 100%;
+    font-weight: bolder;
+    
+}
+#cart p {
+    color:rgba(10, 10, 10, 0.322) ;
+    font-size: 100%;
+    font-weight: lighter;
+    font-style: oblique;
+}
+
+#cart button:hover{
+transform: scale(1.09);
+transition: all 2s linear;
+
+    background: rgba(255, 255, 255, 0.15);
+    
+    
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px); /
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    
+
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+    
+    border-radius: 16px;
+
+}
+#cart:hover{
+    background-color: white;
+    transform: scale(1.05);
+    box-shadow:0 8px 32px rgba(0, 0, 0, 0.2) ;
+}
